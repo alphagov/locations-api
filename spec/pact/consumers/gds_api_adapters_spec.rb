@@ -5,14 +5,6 @@ require File.expand_path("../../../config/environment", __dir__)
 require "pact/rspec"
 
 RSpec.describe "Verify pacts from GDS API Adapter", :pact do
-  Pact.configure do |config|
-    config.before_provider_state_setup do
-    end
-
-    config.after_provider_state_teardown do
-    end
-  end
-
   http_pact_provider "Locations API", opts: {
     http_port: 9292,
     pact_uri: ENV["PACT_URI"],
@@ -54,8 +46,7 @@ RSpec.describe "Verify pacts from GDS API Adapter", :pact do
     end
 
     tear_down do
-      postcode = Postcode.find_by(postcode: "SW1A1AA")
-      postcode.destroy unless postcode.nil?
+      Postcode.find_by(postcode: "SW1A1AA").try(:destroy)
     end
   end
 end
