@@ -482,7 +482,7 @@ GEM
     prism (1.9.0)
     prometheus_exporter (2.3.1)
       webrick
-    psych (5.5.1)
+    psych (5.5.2)
       date
       stringio
     public_suffix (7.1.0)
