@@ -12,7 +12,7 @@ If this fires, you can query which postcode is the least recently updated with:
 
 ..and then try force-updating it with:
 
-`rake update_postcode[<postcode from previous step>]`
+`rake "update_postcode[<postcode from previous step>]"`
 
 If that command crashes, it may indicate (through the error) that the system has
 somehow lost contact with the OS Places API. It may be a transient failure on
