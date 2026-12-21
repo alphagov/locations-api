@@ -124,7 +124,7 @@ GEM
       rexml
     crass (1.0.8)
     csv (3.3.7)
-    date (3.7.0)
+    date (3.7.1)
     diff-lcs (1.6.2)
     domain_name (0.7.20261117)
     drb (2.2.3)
@@ -482,7 +482,7 @@ GEM
     prism (1.9.0)
     prometheus_exporter (2.3.1)
       webrick
-    psych (5.5.4)
+    psych (5.5.5)
       date
       stringio
     public_suffix (7.1.0)
@@ -652,7 +652,7 @@ GEM
       thor (>= 1.0, < 3.0)
     simplecov (1.3.2)
     statsd-ruby (1.5.0)
-    stringio (3.2.1)
+    stringio (3.2.3)
     thor (1.5.0)
     timeout (0.6.1)
     tsort (0.2.0)
