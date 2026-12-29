@@ -1,6 +1,6 @@
 # Alerts
 
-Locations API has one alert ([specified here](charts/monitoring-config/dashboards/locations-api-oldest-postcode.json))
+Locations API has one alert ([specified here](https://github.com/alphagov/govuk-helm-charts/blob/78f7381c975e08cc8cf3bc3149b454fabfa25821/charts/monitoring-config/dashboards/locations-api-oldest-postcode.json))
 
 When this alert is firing, it means that the least recently updated OS Places API
 postcode has not been updated for more than 30 days (normally we'd expect this
