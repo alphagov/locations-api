@@ -1,6 +1,6 @@
 # Alerts
 
-Locations API has one alert ([specified here](charts/monitoring-config/dashboards/locations-api-oldest-postcode.json))
+Locations API has one alert ([specified here](https://github.com/alphagov/govuk-helm-charts/blob/78f7381c975e08cc8cf3bc3149b454fabfa25821/charts/monitoring-config/dashboards/locations-api-oldest-postcode.json))
 
 When this alert is firing, it means that the least recently updated OS Places API
 postcode has not been updated for more than 30 days (normally we'd expect this
@@ -12,7 +12,7 @@ If this fires, you can query which postcode is the least recently updated with:
 
 ..and then try force-updating it with:
 
-`rake "update_postcode[<postcode from previous step>]"`
+`rake 'update_postcode[<postcode from previous step>]'`
 
 If that command crashes, it may indicate (through the error) that the system has
 somehow lost contact with the OS Places API. It may be a transient failure on

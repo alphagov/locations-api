@@ -18,4 +18,4 @@ This will show you the least recently updated postcode in the database from thos
 
 This will try to update the postcode from OS Places API, regardless of what type of postcode it currently is. It will output the result of the update.
 
-`rake update_postcode[SW1A 1AA]`
+`rake 'update_postcode[SW1A 1AA]'`
